@@ -1,0 +1,51 @@
+# Trentino Gravel — mappe, GPX ed embed
+
+Pagine statiche (GitHub Pages da `main`, https://advlabbik.github.io/trentino-gravel-mappe/)
+con i tre percorsi del Trentino Gravel. Nessun build step: ogni pagina porta
+le coordinate **dentro di sé**, in una riga-dati JSON semplificata dal GPX.
+
+## Chi usa cosa
+
+| File | Dati inline | Chi lo guarda |
+|---|---|---|
+| `index.html` | `const TRACKS = {corto,medio,lungo}` | landing pubblica con card, mappe e badge |
+| `map-corto/medio/lungo.html` | `const T={coords,dist,up,start,end,n}` | **embed nel documento Notion "Presentazione Territori"** (APT) |
+| `map-tutti.html` | `const D={...}` | mappa unica dei tre percorsi, stesso doc Notion |
+| `percorso-*.html` | `const T={coords,ele}` | pagine con altimetria sincronizzata + bottone Scarica GPX |
+| `embed/embed-*.html` | `var T={coords,ele}` | **snippet da INCOLLARE** in blocchi HTML (area personale) — le copie incollate restano congelate: dopo un aggiornamento vanno ricollate |
+| `gpx/` | — | file scaricabili. Le versioni vecchie (V1.8) **restano pubblicate**: i link già inviati agli iscritti non si rompono |
+
+Gli embed del documento Notion puntano a QUESTO repo (advlabbik) con un
+parametro `?v=N` — dopo ogni aggiornamento va alzato per svecchiare la cache
+degli iframe. Il vecchio mirror su Ligamaister è fermo alla V1.8 e non serve
+più a niente (bypassato il 27/8/2026).
+
+## Aggiornare le tracce (nuova versione GPX)
+
+1. Copiare i GPX nuovi in `gpx/` con il nome canonico
+   `Trentino-Gravel-2026-<Percorso>-V<x.y>.gpx` (senza cancellare i vecchi).
+2. Rigenerare i blob delle pagine, solo per i percorsi cambiati:
+
+   ```bash
+   python scripts/rigenera_tracce.py medio="gpx/....gpx" lungo="gpx/....gpx" --guida="../tg-guida/tracks.js"
+   ```
+
+   Lo script legge dal blob attuale il numero di punti bersaglio di ogni
+   pagina, semplifica il GPX nuovo con RDP fino a quel bersaglio e riscrive la
+   sola riga-dati preservando formato e fine riga: i percorsi non passati
+   restano **byte-identici** (verificato: rilanciato sugli stessi GPX produce
+   diff nullo). Il flag `--guida` rigenera anche `tracks.js` della guida.
+3. Aggiornare A MANO i link `Scarica GPX` (percorso-*, embed/*) alla versione
+   nuova e — se Andrea li cambia — i km/D+ ufficiali in chip, badge e card.
+   **I numeri ufficiali non si ricalcolano mai dal GPX** (il GPS misura meno):
+   li decide Andrea, memoria `tg-dati-ufficiali-percorsi`.
+4. Nel repo `tg-guida`: rigenerare i POI (`scripts/gen_poi.py` poi
+   `scripts/gen_meccanici.py`, procedura e trappole in
+   `docs/generazione-poi.md`), bumpare la cache in `sw.js`.
+5. Push, poi alzare `?v=` negli embed del doc Notion. Se dopo qualche minuto
+   Pages serve ancora la versione vecchia, un commit vuoto risveglia la build.
+
+Ultimo giro completo: **V2.0 del 27/8/2026** (varianti in val di Fiemme su
+medio e lungo, zona Bellamonte solo medio; corto identico e non toccato;
+ufficiali 216×3.000 / 357×7.100 / 376×7.900). Prossimo previsto: freeze GPX
+del 31/8 (Pinzolo, Torbole e San Martino ancora aperti).
