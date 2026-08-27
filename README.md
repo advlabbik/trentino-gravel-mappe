@@ -13,7 +13,7 @@ le coordinate **dentro di sé**, in una riga-dati JSON semplificata dal GPX.
 | `map-tutti.html` | `const D={...}` | mappa unica dei tre percorsi, stesso doc Notion |
 | `percorso-*.html` | `const T={coords,ele}` | pagine con altimetria sincronizzata + bottone Scarica GPX |
 | `embed/embed-*.html` | `var T={coords,ele}` | **snippet da INCOLLARE** in blocchi HTML (area personale) — le copie incollate restano congelate: dopo un aggiornamento vanno ricollate |
-| `gpx/` | — | file scaricabili. Le versioni vecchie (V1.8) **restano pubblicate**: i link già inviati agli iscritti non si rompono |
+| `gpx/` | — | file scaricabili. Le versioni vecchie (V1.8, V2.0) **restano pubblicate**: i link già inviati agli iscritti non si rompono |
 
 Gli embed del documento Notion puntano a QUESTO repo (advlabbik) con un
 parametro `?v=N` — dopo ogni aggiornamento va alzato per svecchiare la cache
@@ -45,7 +45,8 @@ più a niente (bypassato il 27/8/2026).
 5. Push, poi alzare `?v=` negli embed del doc Notion. Se dopo qualche minuto
    Pages serve ancora la versione vecchia, un commit vuoto risveglia la build.
 
-Ultimo giro completo: **V2.0 del 27/8/2026** (varianti in val di Fiemme su
-medio e lungo, zona Bellamonte solo medio; corto identico e non toccato;
-ufficiali 216×3.000 / 357×7.100 / 376×7.900). Prossimo previsto: freeze GPX
-del 31/8 (Pinzolo, Torbole e San Martino ancora aperti).
+Ultimo giro completo: **V2.2 del 27/8/2026** (deviazione per la zona in frana
+nel comune di Pinzolo solo corto, km ~91-96; tratto Torbole/Garda rivisto su
+tutti e tre, km ~23,4, −0,8 km a percorso; ufficiali invariati 216×3.000 /
+357×7.100 / 376×7.900). Dei tre punti aperti al giro V2.0, San Martino si è
+chiuso senza modifiche. Prossimo previsto: freeze GPX del 31/8.
