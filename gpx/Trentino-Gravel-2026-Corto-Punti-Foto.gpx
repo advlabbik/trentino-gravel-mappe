@@ -202,44 +202,6 @@
     </extensions>
   </wpt>
 
-  <wpt lat="46.064855000004172" lon="10.928316973149776">
-    <ele>854.98992899999996</ele>
-    <time>2026-07-01T08:26:12Z</time>
-    <name>Drones Foto Spaziale (macchinabile ma in traccia)</name>
-    <sym>Scenic Area</sym>
-    <type>user</type>
-    <extensions>
-      <gpxx:WaypointExtension>
-        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
-      </gpxx:WaypointExtension>
-      <wptx1:WaypointExtension>
-        <wptx1:DisplayMode>SymbolAndName</wptx1:DisplayMode>
-      </wptx1:WaypointExtension>
-      <ctx:CreationTimeExtension>
-        <ctx:CreationTime>2026-07-01T08:26:12Z</ctx:CreationTime>
-      </ctx:CreationTimeExtension>
-    </extensions>
-  </wpt>
-
-  <wpt lat="46.214317996054888" lon="11.145849991589785">
-    <ele>218.92602500000001</ele>
-    <time>2026-06-29T07:57:54Z</time>
-    <name>Drones Foto su argine?</name>
-    <sym>Scenic Area</sym>
-    <type>user</type>
-    <extensions>
-      <gpxx:WaypointExtension>
-        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
-      </gpxx:WaypointExtension>
-      <wptx1:WaypointExtension>
-        <wptx1:DisplayMode>SymbolAndName</wptx1:DisplayMode>
-      </wptx1:WaypointExtension>
-      <ctx:CreationTimeExtension>
-        <ctx:CreationTime>2026-06-29T07:57:54Z</ctx:CreationTime>
-      </ctx:CreationTimeExtension>
-    </extensions>
-  </wpt>
-
   <wpt lat="46.226992607116699" lon="10.8270263671875">
     <ele>1497.9765625</ele>
     <time>2026-09-09T15:07:50Z</time>
@@ -347,25 +309,6 @@
       </wptx1:WaypointExtension>
       <ctx:CreationTimeExtension>
         <ctx:CreationTime>2026-09-09T15:14:27Z</ctx:CreationTime>
-      </ctx:CreationTimeExtension>
-    </extensions>
-  </wpt>
-
-  <wpt lat="46.207314496859908" lon="11.035678675398231">
-    <ele>525.49609375</ele>
-    <time>2026-07-11T16:52:03Z</time>
-    <name>Terra Forestale discesa</name>
-    <sym>Scenic Area</sym>
-    <type>user</type>
-    <extensions>
-      <gpxx:WaypointExtension>
-        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
-      </gpxx:WaypointExtension>
-      <wptx1:WaypointExtension>
-        <wptx1:DisplayMode>SymbolAndName</wptx1:DisplayMode>
-      </wptx1:WaypointExtension>
-      <ctx:CreationTimeExtension>
-        <ctx:CreationTime>2026-07-11T16:52:03Z</ctx:CreationTime>
       </ctx:CreationTimeExtension>
     </extensions>
   </wpt>
