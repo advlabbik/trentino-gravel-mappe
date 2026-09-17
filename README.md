@@ -45,7 +45,20 @@ più a niente (bypassato il 27/8/2026).
 5. Push, poi alzare `?v=` negli embed del doc Notion. Se dopo qualche minuto
    Pages serve ancora la versione vecchia, un commit vuoto risveglia la build.
 
-Ultimo giro completo: **V2.2 del 27/8/2026** (deviazione per la zona in frana
+Ultimo giro completo: **V3.0 del 17/9/2026, le tracce DEFINITIVE** consegnate
+da Andrea in cinque file (Medio e Lungo spezzati in due a Predazzo, km 171,3,
+perche' oltre i 10.000 punti i GPS Garmin non caricano una traccia): in `gpx/`
+ci sono il Corto, i file UNITI di Medio e Lungo (usati per le geometrie delle
+pagine e dalla mappa Stay22 della guida) e le due PARTI `-parte1/-parte2`, che
+sono quelle da scaricare (le pagine percorso e gli embed hanno due tasti).
+Cambia soprattutto il tratto dopo Canal San Bovo su Medio e Lungo: **Cinque
+Croci chiuso per lavori → passo Brocon 1.616 m e Pieve Tesino**; poi uscita da
+Rovereto, Sarche, San Martino, Levico, Vattaro, Mattarello. Ufficiali
+invariati 216×3.000 / 357×7.100 / 376×7.900 (il GPX misura 210 / 352 / 370).
+La copia canonica dei GPX V3.0 sta ANCHE nel repo `tg-guida` (`gpx/`), da cui
+l'app li serve da sola. Embed Notion portati a `?v=22`.
+
+Giro precedente: **V2.2 del 27/8/2026** (deviazione per la zona in frana
 nel comune di Pinzolo solo corto, km ~91-96; tratto Torbole/Garda rivisto su
 tutti e tre, km ~23,4, −0,8 km a percorso; ufficiali invariati 216×3.000 /
 357×7.100 / 376×7.900). Dei tre punti aperti al giro V2.0, San Martino si è
