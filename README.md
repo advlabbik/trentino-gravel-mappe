@@ -54,7 +54,7 @@ sono quelle da scaricare (le pagine percorso e gli embed hanno due tasti).
 Cambia soprattutto il tratto dopo Canal San Bovo su Medio e Lungo: **Cinque
 Croci chiuso per lavori → passo Brocon 1.616 m e Pieve Tesino**; poi uscita da
 Rovereto, Sarche, San Martino, Levico, Vattaro, Mattarello. Ufficiali
-invariati 216×3.000 / 357×7.100 / 376×7.900 (il GPX misura 210 / 352 / 370).
+cambiati da Andrea il pomeriggio del 17/9: **Corto 210×3.000 / Medio 353×6.740 / Lungo 371×7.400** (prima 216×3.000 / 357×7.100 / 376×7.900; il GPX misura 210 / 352 / 370).
 La copia canonica dei GPX V3.0 sta ANCHE nel repo `tg-guida` (`gpx/`), da cui
 l'app li serve da sola. Embed Notion portati a `?v=22`.
 
