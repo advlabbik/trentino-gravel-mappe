@@ -13,7 +13,7 @@ le coordinate **dentro di sé**, in una riga-dati JSON semplificata dal GPX.
 | `map-tutti.html` | `const D={...}` | mappa unica dei tre percorsi, stesso doc Notion |
 | `percorso-*.html` | `const T={coords,ele}` | pagine con altimetria sincronizzata + bottone Scarica GPX |
 | `embed/embed-*.html` | `var T={coords,ele}` | **snippet da INCOLLARE** in blocchi HTML (area personale) — le copie incollate restano congelate: dopo un aggiornamento vanno ricollate |
-| `foto-2026.html` | `const D={ambiti,punti,tracce,foto,link,immich}` | **mappa delle foto 2026 per ambito APT**, in iframe su trentinogravel.com/territori. Non si modifica a mano, si rigenera da `Trentino Gravel7\Per_le_APToto_apt` (LEGGIMI li') e si ricopia qui |
+| `foto-2026.html` | `const D={ambiti,punti,tracce,foto,link,immich}` | **mappa delle foto 2026 per ambito APT**, in iframe su trentinogravel.com/territori. Non si modifica a mano, si rigenera da `C:\CoworkClaude\Trentino Gravel7\Per_le_APToto_apt` (LEGGIMI lì) e si ricopia qui |
 | `gpx/` | — | file scaricabili. Le versioni vecchie (V1.8, V2.0) **restano pubblicate**: i link già inviati agli iscritti non si rompono |
 
 Gli embed del documento Notion puntano a QUESTO repo (advlabbik) con un
